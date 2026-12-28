@@ -17,7 +17,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/loop.gif" alt="Anime loop" width="420" />
+  <img src="assets/loop.gif" alt="Anime loop" width="460" />
 </div>
 
 <br/>
