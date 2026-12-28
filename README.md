@@ -6,6 +6,10 @@
 
 <br/><br/>
 
+<img src="assets/status.svg" alt="Status" width="100%" />
+
+<br/><br/>
+
 <sub><code>サイバーセキュリティ</code> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sayanthmuther/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/Sayanth-M">GitHub</a></sub>
 
 </div>
@@ -29,6 +33,17 @@
 <img src="assets/cards.svg" alt="Focus and Environment" width="100%" />
 
 </div>
+
+<br/>
+
+<details>
+<summary><code>Notes &amp; Disclosure</code></summary>
+<br/>
+
+- Responsible disclosure preferred for security findings.
+- Self-hosted assets only (no third-party trackers or dynamic stat widgets).
+
+</details>
 
 ---
 
