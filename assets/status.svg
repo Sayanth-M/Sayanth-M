@@ -1,0 +1,89 @@
+<svg width="850" height="52" viewBox="0 0 850 52" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090b" stop-opacity="0" />
+      <stop offset="14%" stop-color="#14080e" stop-opacity="0.96" />
+      <stop offset="50%" stop-color="#240915" stop-opacity="0.98" />
+      <stop offset="86%" stop-color="#14080e" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.1" />
+      <stop offset="28%" stop-color="#e11d48" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#fb7185" stop-opacity="1" />
+      <stop offset="72%" stop-color="#e11d48" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0.1" />
+    </linearGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fda4af" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="pillClip">
+      <rect x="65" y="7" width="720" height="38" rx="10" />
+    </clipPath>
+
+    <style>
+      .txt-main { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #ffe4e6; letter-spacing: 1.5px; }
+      .txt-tag  { font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #fda4af; letter-spacing: 1.2px; }
+      .txt-dim  { font: 500 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #a1a1aa; letter-spacing: 1px; }
+      .sep      { font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e11d48; }
+
+      .dot {
+        fill: #fb7185;
+        animation: pulse 2.2s ease-in-out infinite;
+      }
+      .sweep {
+        animation: sweepMove 4.2s ease-in-out infinite;
+      }
+      .bracket {
+        stroke: #fda4af;
+        stroke-width: 1.6;
+        fill: none;
+        opacity: 0.85;
+      }
+
+      @keyframes pulse {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes sweepMove {
+        0% { transform: translateX(-260px); opacity: 0; }
+        25% { opacity: 1; }
+        75% { opacity: 1; }
+        100% { transform: translateX(880px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#pillClip)">
+    
+    <rect x="65" y="7" width="720" height="38" fill="url(#bgGrad)" />
+
+    
+    <rect x="0" y="7" width="180" height="38" fill="url(#sweepGrad)" class="sweep" />
+
+    
+    <line x1="65" y1="7.5" x2="785" y2="7.5" stroke="url(#borderGrad)" stroke-width="1.2" />
+    <line x1="65" y1="44.5" x2="785" y2="44.5" stroke="url(#borderGrad)" stroke-width="1.2" />
+
+    
+    <circle cx="96" cy="26" r="4" class="dot" />
+    <text x="112" y="30" class="txt-main">ACTIVE RESEARCH</text>
+
+    <text x="278" y="30" class="sep">//</text>
+    <text x="306" y="30" class="txt-dim">ZERO-API ASSETS</text>
+
+    <text x="466" y="30" class="sep">//</text>
+    <text x="494" y="30" class="txt-tag">RESPONSIBLE DISCLOSURE</text>
+  </g>
+
+  
+  <path d="M77 14 L67 14 L67 24" class="bracket" />
+  <path d="M773 14 L783 14 L783 24" class="bracket" />
+  <path d="M77 38 L67 38 L67 28" class="bracket" />
+  <path d="M773 38 L783 38 L783 28" class="bracket" />
+</svg>
