@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-<img src="assets/status.svg" alt="Status" width="100%" />
+<img src="assets/status.svg?v=2" alt="Status" width="100%" />
 
 <br/><br/>
 
