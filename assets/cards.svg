@@ -1,0 +1,59 @@
+<svg width="850" height="230" viewBox="0 0 850 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0d10" />
+      <stop offset="100%" stop-color="#1a0b12" />
+    </linearGradient>
+    <linearGradient id="edgeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="50%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#9333ea" />
+    </linearGradient>
+    <style>
+      .title { font: 700 13px ui-monospace, Menlo, monospace; fill: #fda4af; letter-spacing: 2px; }
+      .item { font: 600 14px system-ui, -apple-system, sans-serif; fill: #f4f4f5; }
+      .desc { font: 400 12.5px system-ui, -apple-system, sans-serif; fill: #a1a1aa; }
+      .tag  { font: 600 11.5px ui-monospace, Menlo, monospace; fill: #e4e4e7; }
+    </style>
+  </defs>
+
+  
+  <rect x="8" y="10" width="490" height="210" rx="12" fill="url(#cardBg)" stroke="#27272a" stroke-width="1" />
+  <rect x="8" y="10" width="4" height="210" rx="2" fill="url(#edgeGrad)" />
+  <text x="30" y="42" class="title">FOCUS // SCOPE</text>
+
+  <circle cx="34" cy="76" r="4" fill="#fb7185" />
+  <text x="48" y="80" class="item">Web &amp; App Security</text>
+  <text x="48" y="99" class="desc">Attack surface mapping, auth flaws, responsible disclosure</text>
+
+  <circle cx="34" cy="132" r="4" fill="#e11d48" />
+  <text x="48" y="136" class="item">Systems &amp; Networking</text>
+  <text x="48" y="155" class="desc">Packet analysis, Linux internals, diagnostics</text>
+
+  <circle cx="34" cy="188" r="4" fill="#c084fc" />
+  <text x="48" y="192" class="item">Tooling &amp; Automation</text>
+  <text x="48" y="211" class="desc">Python &amp; Bash CLI utilities, reproducible workflows</text>
+
+  
+  <rect x="516" y="10" width="326" height="210" rx="12" fill="url(#cardBg)" stroke="#27272a" stroke-width="1" />
+  <rect x="516" y="10" width="326" height="4" rx="2" fill="url(#edgeGrad)" />
+  <text x="538" y="42" class="title">ENVIRONMENT</text>
+
+  <rect x="538" y="64" width="118" height="28" rx="6" fill="#18181b" stroke="#e11d48" stroke-opacity="0.5" />
+  <text x="597" y="82" text-anchor="middle" class="tag">Linux · Windows</text>
+
+  <rect x="666" y="64" width="154" height="28" rx="6" fill="#18181b" stroke="#fb7185" stroke-opacity="0.5" />
+  <text x="743" y="82" text-anchor="middle" class="tag">Python · Bash · SQL</text>
+
+  <rect x="538" y="106" width="90" height="28" rx="6" fill="#18181b" stroke="#c084fc" stroke-opacity="0.5" />
+  <text x="583" y="124" text-anchor="middle" class="tag">Git</text>
+
+  <rect x="638" y="106" width="182" height="28" rx="6" fill="#18181b" stroke="#e11d48" stroke-opacity="0.5" />
+  <text x="729" y="124" text-anchor="middle" class="tag">Burp Suite</text>
+
+  <rect x="538" y="148" width="136" height="28" rx="6" fill="#18181b" stroke="#fb7185" stroke-opacity="0.5" />
+  <text x="606" y="166" text-anchor="middle" class="tag">Wireshark</text>
+
+  <rect x="684" y="148" width="136" height="28" rx="6" fill="#18181b" stroke="#c084fc" stroke-opacity="0.5" />
+  <text x="752" y="166" text-anchor="middle" class="tag">Nmap</text>
+</svg>
