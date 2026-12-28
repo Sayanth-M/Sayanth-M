@@ -17,7 +17,9 @@
 <br/>
 
 <div align="center">
-  <img src="assets/loop.gif" alt="Anime loop" width="460" />
+
+<img src="https://raw.githubusercontent.com/Sayanth-M/Sayanth-M/main/assets/loop.gif" alt="Anime loop" width="460" />
+
 </div>
 
 <br/>
