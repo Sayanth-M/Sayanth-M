@@ -24,23 +24,11 @@
 
 <br/>
 
-| Focus | Scope |
-| :--- | :--- |
-| **Web & App Security** | Attack surface analysis, authentication flaws, responsible disclosure |
-| **Systems & Networking** | Network behavior, diagnostics, and internals |
-| **Tooling & Automation** | Practical scripts and CLI utilities |
+<div align="center">
 
-<br/>
+<img src="assets/cards.svg" alt="Focus and Environment" width="100%" />
 
-<details>
-<summary><code>Environment &amp; Stack</code></summary>
-<br/>
-
-- **Platforms:** Linux, Windows
-- **Languages:** Python, Bash, SQL
-- **Analysis:** Git, Burp Suite, Wireshark, Nmap
-
-</details>
+</div>
 
 ---
 
