@@ -4,36 +4,42 @@
   <img src="assets/banner.svg" alt="Sayanth M" width="100%" />
 </a>
 
-<br/><br/>
+<br/>
 
-<sub><code>サイバーセキュリティ</code> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sayanthmuther/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/Sayanth-M">GitHub</a></sub>
+<code>サイバーセキュリティ</code> · <a href="https://www.linkedin.com/in/sayanthmuther/"><b>LinkedIn</b></a> · <a href="https://github.com/Sayanth-M"><b>GitHub</b></a>
 
 </div>
 
 ---
 
-> *"If you don't know where you're going, any road will take you there."*
-
-<br/>
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sayanth-M/Sayanth-M/main/assets/loop.gif" alt="Anime loop" width="460" />
+> *"If you don't know where you're going, any road will take you there."*
 
 </div>
 
 <br/>
 
+<div align="center">
+
+<img src="assets/loop.gif" alt="Anime loop" width="440" />
+
+</div>
+
+<br/>
+
+---
+
 | Focus | Scope |
 | :--- | :--- |
-| **Security** | Attack surface analysis, authentication flaws, responsible disclosure |
-| **Systems** | Network behavior, diagnostics, and internals |
-| **Tooling** | Practical scripts and CLI utilities |
+| **Web & App Security** | Attack surface analysis, authentication flaws, responsible disclosure |
+| **Systems & Networking** | Network behavior, diagnostics, and internals |
+| **Tooling & Automation** | Practical scripts and CLI utilities |
 
 <br/>
 
 <details>
-<summary><code>Environment</code></summary>
+<summary><code>Environment &amp; Stack</code></summary>
 <br/>
 
 - **Platforms:** Linux, Windows
@@ -46,6 +52,6 @@
 
 <div align="center">
 
-<sub><code>Sayanth-M</code></sub>
+<code>◆</code> &nbsp; <code>Sayanth-M</code> &nbsp; <code>◆</code>
 
 </div>
